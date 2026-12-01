@@ -35,8 +35,8 @@ Build (SD card):
 
 ## Component versions
 
-Set in `kas/bsp.yml`; all three are fetched from the public `altera-fpga` repositories with
-`SRCREV = "${AUTOREV}"`, i.e. the tip of the branch at build time.
+Set in `kas/bsp.yml`; all three are fetched from the public `altera-fpga` repositories and
+pinned to the exact commits tagged `QPDS26.3_REL_BASELINE_PR`.
 
 | Component | Branch | Recipe version |
 |-----------|--------|----------------|
@@ -116,7 +116,7 @@ Following is the top level view of the yocto_linux framework.
 - **Kconfig**  
 Contains configuration definitions for KAS menu options to configure the Yocto.
 - **kas.yml**  
-kas.yaml is the configuration file used by KAS and contains the info of repos to be cloned, machine and other Yocto related configurations.
+kas.yaml is the configuration file used by KAS and contains the info of repos to be cloned, machine and other Yocto related configurations. Layer and BSP component revisions are pinned to the exact commits validated for this release.
 
 - **kas/image**  
 The image directory contains yaml configurations for core-image-minimal, console-image-minimal and gsrd-console-image targets.

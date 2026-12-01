@@ -64,7 +64,7 @@ else
 fi
 
 download_get_pip() {
-    # Prefer curl/wget; fall back to Python (no curl on some ARC hosts)
+    # Prefer curl/wget; fall back to Python where neither is installed
     if command -v curl >/dev/null 2>&1; then
         curl -fsSL https://bootstrap.pypa.io/get-pip.py -o /tmp/get-pip.py
     elif command -v wget >/dev/null 2>&1; then
