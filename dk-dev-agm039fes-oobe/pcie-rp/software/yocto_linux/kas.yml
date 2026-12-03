@@ -78,3 +78,7 @@ local_conf_header:
   kernel-modules: |
     KERNEL_MODULE_PROBECONF = "cfg80211"
     module_conf_cfg80211 = "blacklist cfg80211"
+
+  build-params: |
+    BB_NUMBER_THREADS = "32"
+    PARALLEL_MAKE = "-j 32"
